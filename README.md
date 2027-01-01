@@ -35,8 +35,10 @@ SMART CAFE/
 ├── catering.html           # Catering packages, custom cakes & inquiry form
 ├── about.html              # Bakery story, daily timeline & lightbox gallery
 ├── contact.html            # Live hours, contact form, parking & map card
-├── server.js               # Zero-dependency Node static preview server
 ├── package.json            # npm start / dev scripts
+├── vercel.json             # Vercel static hosting & cache headers
+├── scripts/
+│   └── server.js           # Zero-dependency local Node preview server
 ├── site.webmanifest        # Web app manifest
 ├── _headers                # Cache & security headers (Netlify / Cloudflare Pages)
 ├── robots.txt              # Search engine crawler instructions
@@ -73,7 +75,8 @@ This folder can be deployed directly as a static site (no build command required
 
 - **Netlify** — drag & drop the folder or connect the repo (automatically applies `_headers`).
 - **Cloudflare Pages** — deploy with no build step (automatically applies `_headers`).
-- **Vercel / GitHub Pages** — publish the root folder directly.
+- **Vercel** — import the repo directly (auto-configured via `vercel.json`).
+- **GitHub Pages** — enable under **Settings → Pages → Deploy from a branch (`main` / `/ (root)`)**.
 
 ## Local Asset Credits
 
