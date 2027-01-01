@@ -1,0 +1,10 @@
+{
+  "name": "smart-cafe-bakery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local responsive & fast static website for Smart Café & Bakery.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
