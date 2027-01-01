@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 const PORT = Number(process.env.PORT) || 3000;
-const HOST = '127.0.0.1';
+const HOST = process.env.HOST || '0.0.0.0';
 const ROOT = __dirname;
 
 const MIME_TYPES = {
@@ -36,6 +36,8 @@ const server = http.createServer((req, res) => {
   fs.stat(filePath, (err, stats) => {
     if (!err && stats.isDirectory()) {
       filePath = path.join(filePath, 'index.html');
+    } else if (err && !path.extname(filePath)) {
+      filePath = `${filePath}.html`;
     }
 
     fs.readFile(filePath, (readErr, data) => {
@@ -56,6 +58,7 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`Smart Café & Bakery is running at http://${HOST}:${PORT}`);
+  const displayHost = HOST === '0.0.0.0' ? '127.0.0.1' : HOST;
+  console.log(`Smart Café & Bakery is running at http://${displayHost}:${PORT}`);
   console.log('Press Ctrl+C to stop the server.');
 });
