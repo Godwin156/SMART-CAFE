@@ -1,0 +1,17 @@
+{
+  "name": "Smart Café & Bakery",
+  "short_name": "Smart Café",
+  "description": "Artisan sourdough bakery, French pastries, and specialty coffee roasted locally.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#2B1D14",
+  "icons": [
+    {
+      "src": "assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Smart Café & Bakery emblem">
+  <rect width="64" height="64" rx="16" fill="#2B1D14"/>
+  <path d="M19 28h20v11a10 10 0 0 1-20 0V28z" fill="none" stroke="#FAF6F0" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M39 31h4a4.5 4.5 0 0 1 0 9h-4" fill="none" stroke="#FAF6F0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M16 49h26" stroke="#C26B3A" stroke-width="3" stroke-linecap="round"/>
+  <path d="M24 22c0-3 2-3.5 2-6M30 22c0-3 2-3.5 2-6M36 22c0-3 2-3.5 2-6" fill="none" stroke="#C26B3A" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
